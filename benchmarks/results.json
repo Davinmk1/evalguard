@@ -1,0 +1,149 @@
+{
+  "peeking_optional_stopping": {
+    "n_trials_h0": 5000,
+    "n_trials_h1": 2000,
+    "n_max": 500,
+    "peek_every": 10,
+    "alpha": 0.05,
+    "naive_z_fpr_at_500": 0.3206,
+    "naive_t_fpr_at_500": 0.3284,
+    "savi_bernoulli_fpr_at_500": 0.0078,
+    "savi_paired_fpr_at_500": 0.0224,
+    "savi_bernoulli_power_at_500_050_vs_065": 0.9515,
+    "savi_paired_power_at_500_d025": 0.9965
+  },
+  "judge_calibration": {
+    "n_trials_per_theta": 2000,
+    "tpr": 0.88,
+    "tnr": 0.72,
+    "n_eval": 500,
+    "n_pos_cal": 100,
+    "n_neg_cal": 100,
+    "per_theta": [
+      {
+        "true_theta": 0.1,
+        "raw_mean": 0.339836,
+        "raw_bias": 0.23983600000000002,
+        "rg_mean": 0.09757113028837304,
+        "rg_bias": -0.002428869711626966,
+        "rg_std": 0.06719927140570009,
+        "raw_wilson_coverage": 0.0,
+        "rg_eval_only_coverage": 0.6385,
+        "rg_delta_coverage": 0.958,
+        "rg_bootstrap_coverage": 0.945
+      },
+      {
+        "true_theta": 0.25,
+        "raw_mean": 0.430167,
+        "raw_bias": 0.18016700000000002,
+        "rg_mean": 0.24582870430496734,
+        "rg_bias": -0.004171295695032662,
+        "rg_std": 0.07087179389180537,
+        "raw_wilson_coverage": 0.0,
+        "rg_eval_only_coverage": 0.6925,
+        "rg_delta_coverage": 0.957,
+        "rg_bootstrap_coverage": 0.953
+      },
+      {
+        "true_theta": 0.4,
+        "raw_mean": 0.520144,
+        "raw_bias": 0.12014400000000003,
+        "rg_mean": 0.3975117314241616,
+        "rg_bias": -0.002488268575838448,
+        "rg_std": 0.06359906514579022,
+        "raw_wilson_coverage": 0.0005,
+        "rg_eval_only_coverage": 0.754,
+        "rg_delta_coverage": 0.9585,
+        "rg_bootstrap_coverage": 0.952
+      },
+      {
+        "true_theta": 0.55,
+        "raw_mean": 0.6098830000000001,
+        "raw_bias": 0.05988300000000002,
+        "rg_mean": 0.549224109029299,
+        "rg_bias": -0.0007758909707010764,
+        "rg_std": 0.05900022495715095,
+        "raw_wilson_coverage": 0.224,
+        "rg_eval_only_coverage": 0.7785,
+        "rg_delta_coverage": 0.9625,
+        "rg_bootstrap_coverage": 0.9475
+      },
+      {
+        "true_theta": 0.7,
+        "raw_mean": 0.699475,
+        "raw_bias": -0.0005249999999999977,
+        "rg_mean": 0.6984704936935074,
+        "rg_bias": -0.0015295063064925118,
+        "rg_std": 0.056007820461758354,
+        "raw_wilson_coverage": 0.9585,
+        "rg_eval_only_coverage": 0.7735,
+        "rg_delta_coverage": 0.965,
+        "rg_bootstrap_coverage": 0.9515
+      },
+      {
+        "true_theta": 0.85,
+        "raw_mean": 0.7900560000000001,
+        "raw_bias": -0.059943999999999886,
+        "rg_mean": 0.8512044735383317,
+        "rg_bias": 0.0012044735383317517,
+        "rg_std": 0.057335220666481376,
+        "raw_wilson_coverage": 0.0525,
+        "rg_eval_only_coverage": 0.702,
+        "rg_delta_coverage": 0.9635,
+        "rg_bootstrap_coverage": 0.9485
+      },
+      {
+        "true_theta": 0.9,
+        "raw_mean": 0.8192619999999999,
+        "raw_bias": -0.08073800000000009,
+        "rg_mean": 0.8977007362146425,
+        "rg_bias": -0.002299263785357497,
+        "rg_std": 0.05379740821823174,
+        "raw_wilson_coverage": 0.0005,
+        "rg_eval_only_coverage": 0.68,
+        "rg_delta_coverage": 0.9555,
+        "rg_bootstrap_coverage": 0.9535
+      }
+    ],
+    "mean_rg_delta_coverage": 0.96,
+    "mean_rg_bootstrap_coverage": 0.9501428571428571,
+    "mean_rg_eval_only_coverage": 0.717,
+    "mean_raw_wilson_coverage": 0.17657142857142857
+  },
+  "contamination_canary": {
+    "n_train": 260,
+    "n_eval_clean": 200,
+    "n_eval_leaks": 60,
+    "true_positives": 60,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "per_category": {
+      "exact": {
+        "total": 20,
+        "caught_full": 20,
+        "recall_full": 1.0,
+        "caught_text_only": 20,
+        "recall_text_only": 1.0
+      },
+      "whitespace_comment": {
+        "total": 20,
+        "caught_full": 20,
+        "recall_full": 1.0,
+        "caught_text_only": 19,
+        "recall_text_only": 0.95
+      },
+      "ast_renamed": {
+        "total": 20,
+        "caught_full": 20,
+        "recall_full": 1.0,
+        "caught_text_only": 0,
+        "recall_text_only": 0.0
+      }
+    },
+    "elapsed_seconds": 0.29238030000124127,
+    "docs_per_second": 1778.5055969837654
+  }
+}
